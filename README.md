@@ -1,10 +1,6 @@
-# سناریو | SENARIO
+ سناریو | SENARIO
 
 مرجع فیلم و سریال نسخه اصلی با دوبله و زیرنویس فارسی
-
-## 🌐 وبسایت
-
-👉 [senario.in](https://senario.in/)
 
 ## 📱 دانلود اپلیکیشن سناریو
 
@@ -14,6 +10,11 @@
 | اندروید (گوشی/تبلت) | APK | [دانلود](https://senario.in/app/senario.apk) |
 | Android TV | APK · TV | [دانلود](https://senario.in/app/Senario-tv-1.1.apk) |
 | تلویزیون هوشمند | نسخه وب | [ورود](https://apsenario.in/new/tv) |
+
+
+## 🌐 وبسایت
+
+👉 [senario.in](https://senario.in/)
 
 ## ✨ امکانات
 
