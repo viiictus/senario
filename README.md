@@ -6,10 +6,11 @@
 
 | دستگاه | فرمت | لینک |
 |--------|------|------|
-| ویندوز ۱۰/۱۱ | EXE · 64-bit | [دانلود](https://senario.in/app/Senario-Setup-x64.exe) |
-| اندروید (گوشی/تبلت) | APK | [دانلود](https://senario.in/app/senario.apk) |
-| Android TV | APK · TV | [دانلود](https://senario.in/app/Senario-tv-1.1.apk) |
+| ویندوز ۱۰/۱۱ | EXE · 64-bit | [دانلود](https://github.com/viiictus/senario/releases/download/dl/Senario-Setup.1.5.0-x64.exe) |
+| اندروید (گوشی/تبلت) | APK | [دانلود](https://github.com/viiictus/senario/releases/download/dl/senario.1.3.0.apk) |
+| Android TV | APK · TV | [دانلود](https://github.com/viiictus/senario/releases/download/dl/tvsenario.1.3.0.apk) |
 | تلویزیون هوشمند | نسخه وب | [ورود](https://apsenario.in/new/tv) |
+
 
 
 ## 🌐 وبسایت
